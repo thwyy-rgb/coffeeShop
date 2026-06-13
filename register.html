@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Coffee Management System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div class="login-container">
+        <h2>Coffee Management System</h2>
+        <div class="sub-title" style="color: #3b82f6;">Đăng ký tài khoản</div>
+
+        <form id="registerForm">
+            <div class="input-group">
+                <i class="fa-regular fa-user input-icon"></i>
+                <input type="text" id="username" placeholder="Username" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-regular fa-envelope input-icon"></i>
+                <input type="email" id="registerEmail" placeholder="Email" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock input-icon"></i>
+                <input type="password" id="registerPassword" placeholder="Password" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-shield-halved input-icon"></i>
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+            </div>
+
+            <button type="submit" class="btn-login btn-register">Đăng ký</button>
+        </form>
+
+        <div class="register-link">
+            Đã có tài khoản? <a href="index.html">Đăng nhập ngay</a>
+        </div>
+    </div>
+
+    <script type="module" src="register.js"></script>
+</body>
+</html>

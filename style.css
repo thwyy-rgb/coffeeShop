@@ -1,0 +1,147 @@
+/* Reset CSS cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Bạn thay link ảnh nền quán coffee thực tế của bạn vào đây nhé */
+    background: url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=1920') no-repeat center center/cover;
+    position: relative;
+}
+
+/* Tiêu đề góc trái phía trên */
+.page-title {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #b73a3a; /* Màu đỏ đô tương tự trong ảnh */
+}
+
+/* Khung form đăng nhập */
+.login-container {
+    background-color: rgba(0, 0, 0, 0.75); /* Nền tối trong suốt */
+    backdrop-filter: blur(3px); /* Tạo hiệu ứng mờ nhẹ cho nền phía sau */
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+}
+
+/* Tiêu đề chính hệ thống */
+.login-container h2 {
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* Chữ "Đăng nhập" phụ màu cam đỏ */
+.sub-title {
+    color: #c84b31;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Container cho ô nhập liệu để chèn icon */
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+/* Định dạng các ô input */
+.input-group input {
+    width: 100%;
+    padding: 12px 15px 12px 40px; /* Chừa khoảng trống bên trái cho icon */
+    background-color: #2d3238; /* Màu xám tối của ô input */
+    border: 1px solid #3f444a;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #c84b31; /* Đổi màu viền khi click vào */
+    background-color: #363b42;
+}
+
+/* Placeholder (chữ mờ mặc định) */
+.input-group input::placeholder {
+    color: #757f8a;
+}
+
+/* Định vị icon nằm trong ô input */
+.input-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #757f8a;
+    font-size: 16px;
+}
+
+/* Nút Đăng nhập màu nâu đỏ */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: #963b25; /* Màu nâu đỏ đậm chuẩn gu cafe */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.btn-login:hover {
+    background-color: #b0452c; /
+}
+
+
+.register-link {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+.register-link a {
+    color: #3b82f6; /* Màu xanh link */
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Bổ sung vào cuối file style.css */
+
+/* Định cấu hình riêng cho nút đăng ký để phân biệt với đăng nhập */
+.btn-register {
+    background-color: #2563eb; /* Màu xanh dương hiện đại */
+    margin-bottom: 20px;
+}
+
+.btn-register:hover {
+    background-color: #1d4ed8;
+}
+
+/* Hiệu ứng focus riêng cho ô nhập liệu trang đăng ký nếu muốn đồng bộ màu xanh */
+#registerForm .input-group input:focus {
+    border-color: #3b82f6;
+}

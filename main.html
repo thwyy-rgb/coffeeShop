@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page - Cafe Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style-main.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-feather-pointed"></i> Cafe
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="active">Trang chủ</a></li>
+                <li><a href="#">Menu</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" class="icon-btn"><i class="fa-solid fa-basket-shopping"></i></a>
+                <div class="user-menu-wrapper">
+                    <a href="#" class="icon-btn" id="userIcon"><i class="fa-regular fa-user"></i> <span id="navUsername"></span></a>
+                    <div class="dropdown-menu" id="userDropdown">
+                        <a href="#" id="btnLogout"><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Bắt đầu ngày với một tách<br>đen đá không đường...</h1>
+                <button class="btn-primary">Mua ngay</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="intro-section">
+        <div class="intro-container">
+            <div class="intro-media">
+                <div class="video-placeholder">
+                    <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600" alt="Latte Art">
+                    <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                </div>
+            </div>
+            <div class="intro-text">
+                <h2>Have a ship - Uống gì không?</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <div class="menu-container">
+            <h2 class="section-title">Hôm nay có gì?</h2>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?q=80&w=400" alt="Cà phê cốt dừa">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-name">Cà phê cốt dừa</span>
+                            <span class="product-price">40.000 đ</span>
+                        </div>
+                        <button class="btn-order">Đặt hàng</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=400" alt="Cà phê bạc xỉu">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-name">Cà phê bạc xỉu</span>
+                            <span class="product-price">28.000 đ</span>
+                        </div>
+                        <button class="btn-order">Đặt hàng</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=400" alt="Cà phê nâu">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-name">Cà phê nâu</span>
+                            <span class="product-price">30.000 đ</span>
+                        </div>
+                        <button class="btn-order">Đặt hàng</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1572286258217-40142c1c6a70?q=80&w=400" alt="Ca cao cốt dừa">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-name">Ca cao cốt dừa</span>
+                            <span class="product-price">40.000 đ</span>
+                        </div>
+                        <button class="btn-order">Đặt hàng</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
